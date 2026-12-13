@@ -1,7 +1,7 @@
 ﻿Public Class Transformation
     'Temp Vals
-    Public TXExpression As MathsExpression
-    Public TYExpression As MathsExpression
+    Public TXExpression As ParsedExpression
+    Public TYExpression As ParsedExpression
     Public Probability As Double
     Public Index As Integer
 
@@ -10,12 +10,12 @@
         'Expect expression in form "x, y"
         Dim parts = TempExpression.Split({"$"c}, 2)
         If parts.Length = 2 Then
-            TXExpression = New MathsExpression(parts(0).Trim())
-            TYExpression = New MathsExpression(parts(1).Trim())
+            TXExpression = New ParsedExpression(parts(0).Trim())
+            TYExpression = New ParsedExpression(parts(1).Trim())
         Else
             'If only one expression provided, use it for both coordinates
-            TXExpression = New MathsExpression(TempExpression)
-            TYExpression = New MathsExpression(TempExpression)
+            TXExpression = New ParsedExpression(TempExpression)
+            TYExpression = New ParsedExpression(TempExpression)
         End If
         Index = i
     End Sub

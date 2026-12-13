@@ -73,46 +73,47 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Classes\Fractal Control\Colouring Utils\BitmapWriter.vb" />
-    <Compile Include="Classes\Fractal Control\Colouring Utils\BlendMode.vb" />
-    <Compile Include="Classes\Fractal Control\Colouring Utils\ColourBlender.vb" />
-    <Compile Include="Classes\Fractal Control\Colouring Utils\ColourContext.vb" />
-    <Compile Include="Classes\Fractal Control\Colouring Utils\ColourManager.vb" />
-    <Compile Include="Classes\Fractal Control\Colouring Utils\ColouringAlgorithms\ColouringAlgorithm.vb" />
-    <Compile Include="Classes\Fractal Control\Colouring Utils\ColouringAlgorithms\DensityColouring.vb" />
-    <Compile Include="Classes\Fractal Control\Colouring Utils\ColouringAlgorithms\TransformationColouring.vb" />
-    <Compile Include="Classes\Fractal Control\Colouring Utils\ColouringAlgorithms\IterationColouring.vb" />
-    <Compile Include="Classes\Fractal Control\Colouring Utils\ColourLayer.vb" />
-    <Compile Include="Classes\Fractal Control\Colouring Utils\ColourMap.vb" />
-    <Compile Include="Classes\General Utils\Events.vb" />
-    <Compile Include="Classes\General Utils\Presets.vb" />
-    <Compile Include="Classes\ViewUtils\Camera.vb" />
-    <Compile Include="Classes\Parsing Utils\Expressions\BinaryOperatorExpression.vb" />
-    <Compile Include="Classes\Parsing Utils\Expressions\Expression.vb" />
-    <Compile Include="Classes\Parsing Utils\Expressions\FunctionExpression.vb" />
-    <Compile Include="Classes\Parsing Utils\Expressions\NumberExpression.vb" />
-    <Compile Include="Classes\Parsing Utils\Expressions\UnaryExpression.vb" />
-    <Compile Include="Classes\Parsing Utils\Expressions\VariableExpression.vb" />
-    <Compile Include="Classes\Parsing Utils\PrattParser.vb" />
-    <Compile Include="Classes\Parsing Utils\Tokens + Lexer\Lexer.vb" />
-    <Compile Include="Classes\Parsing Utils\Tokens + Lexer\Token.vb" />
-    <Compile Include="Classes\Parsing Utils\Tokens + Lexer\TokenEnums.vb" />
-    <Compile Include="Classes\Fractal Control\PointStorage.vb" />
-    <Compile Include="Classes\ViewUtils\Viewport.vb" />
-    <Compile Include="Classes\General Utils\ChaosGame.vb" />
-    <Compile Include="Classes\General Utils\FPoint.vb" />
-    <Compile Include="Classes\General Utils\MathsExpression.vb" />
-    <Compile Include="Classes\General Utils\Transformation.vb" />
-    <Compile Include="Classes\Ui Elements\Form1.vb">
+    <Compile Include="Generation\FractalDefinition.vb" />
+    <Compile Include="Rendering\Utils\BitmapWriter.vb" />
+    <Compile Include="Rendering\Utils\BlendMode.vb" />
+    <Compile Include="Rendering\Utils\ColourBlender.vb" />
+    <Compile Include="Rendering\Utils\ColourContext.vb" />
+    <Compile Include="Rendering\Utils\ColourManager.vb" />
+    <Compile Include="Rendering\Algorithms\ColouringAlgorithm.vb" />
+    <Compile Include="Rendering\Algorithms\DensityColouring.vb" />
+    <Compile Include="Rendering\Algorithms\TransformationColouring.vb" />
+    <Compile Include="Rendering\Algorithms\IterationColouring.vb" />
+    <Compile Include="Rendering\Utils\ColourLayer.vb" />
+    <Compile Include="Rendering\Utils\ColourMap.vb" />
+    <Compile Include="Core\General Utils\Events.vb" />
+    <Compile Include="Core\Presets.vb" />
+    <Compile Include="Core\General Utils\Camera.vb" />
+    <Compile Include="MathsParse\Expressions\BinaryOperatorExpression.vb" />
+    <Compile Include="MathsParse\Expressions\Expression.vb" />
+    <Compile Include="MathsParse\Expressions\FunctionExpression.vb" />
+    <Compile Include="MathsParse\Expressions\NumberExpression.vb" />
+    <Compile Include="MathsParse\Expressions\UnaryExpression.vb" />
+    <Compile Include="MathsParse\Expressions\VariableExpression.vb" />
+    <Compile Include="MathsParse\PrattParser.vb" />
+    <Compile Include="MathsParse\Lexing\Lexer.vb" />
+    <Compile Include="MathsParse\Lexing\Token.vb" />
+    <Compile Include="MathsParse\Lexing\TokenEnums.vb" />
+    <Compile Include="Core\PointStorage.vb" />
+    <Compile Include="Core\General Utils\Viewport.vb" />
+    <Compile Include="Generation\ChaosGame.vb" />
+    <Compile Include="Core\General Utils\FPoint.vb" />
+    <Compile Include="MathsParse\ParsedExpression.vb" />
+    <Compile Include="Generation\Transformation.vb" />
+    <Compile Include="UI\Form1.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Classes\Ui Elements\Form1.Designer.vb">
+    <Compile Include="UI\Form1.Designer.vb">
       <DependentUpon>Form1.vb</DependentUpon>
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Classes\Fractal Control\FractalController.vb" />
-    <Compile Include="Classes\Fractal Control\FractalGenerator.vb" />
-    <Compile Include="Classes\Fractal Control\FractalRenderer.vb" />
+    <Compile Include="Core\FractalController.vb" />
+    <Compile Include="Generation\FractalGenerator.vb" />
+    <Compile Include="Rendering\FractalRenderer.vb" />
     <Compile Include="My Project\AssemblyInfo.vb" />
     <Compile Include="My Project\Application.Designer.vb">
       <AutoGen>True</AutoGen>
@@ -128,10 +129,10 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
-    <Compile Include="Classes\Ui Elements\FractalDisplay.vb">
+    <Compile Include="UI\FractalDisplay.vb">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Classes\Ui Elements\TransformationEditor.vb">
+    <Compile Include="UI\TransformationEditor.vb">
       <SubType>UserControl</SubType>
     </Compile>
   </ItemGroup>

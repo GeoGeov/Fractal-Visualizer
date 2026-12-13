@@ -1,4 +1,4 @@
-﻿Public Class MathsExpression
+﻿Public Class ParsedExpression
 
     Private ReadOnly Root As Expression
 
