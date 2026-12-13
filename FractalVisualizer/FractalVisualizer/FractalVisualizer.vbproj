@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -77,14 +77,13 @@
     <Compile Include="Rendering\Utils\BitmapWriter.vb" />
     <Compile Include="Rendering\Utils\BlendMode.vb" />
     <Compile Include="Rendering\Utils\ColourBlender.vb" />
-    <Compile Include="Rendering\Utils\ColourContext.vb" />
     <Compile Include="Rendering\Utils\ColourManager.vb" />
+    <Compile Include="Rendering\Utils\RenderContext.vb" />
+    <Compile Include="Rendering\Utils\RenderSettings.vb" />
     <Compile Include="Rendering\Algorithms\ColouringAlgorithm.vb" />
     <Compile Include="Rendering\Algorithms\DensityColouring.vb" />
     <Compile Include="Rendering\Algorithms\TransformationColouring.vb" />
     <Compile Include="Rendering\Algorithms\IterationColouring.vb" />
-    <Compile Include="Rendering\Utils\ColourLayer.vb" />
-    <Compile Include="Rendering\Utils\ColourMap.vb" />
     <Compile Include="Core\General Utils\Events.vb" />
     <Compile Include="Core\Presets.vb" />
     <Compile Include="Core\General Utils\Camera.vb" />

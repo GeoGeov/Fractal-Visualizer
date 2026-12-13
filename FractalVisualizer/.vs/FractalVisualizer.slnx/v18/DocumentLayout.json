@@ -1,30 +1,42 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\",
+  "WorkspaceRootPath": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|c:\\users\\gggeo\\documents\\github\\fractal visualizer\\fractalvisualizer\\fractalvisualizer\\generation\\fractalgenerator.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\generation\\fractalgenerator.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|c:\\users\\gggeo\\downloads\\fractalvisualizer_rendering_overhaul\\fractalvisualizer\\fractalvisualizer\\core\\fractalcontroller.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\core\\fractalcontroller.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\fractalvisualizer\\generation\\fractaldefinition.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\generation\\fractaldefinition.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|c:\\users\\gggeo\\downloads\\fractalvisualizer_rendering_overhaul\\fractalvisualizer\\fractalvisualizer\\core\\pointstorage.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\core\\pointstorage.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\fractalvisualizer\\mathsparse\\parsedexpression.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\mathsparse\\parsedexpression.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|c:\\users\\gggeo\\downloads\\fractalvisualizer_rendering_overhaul\\fractalvisualizer\\fractalvisualizer\\rendering\\algorithms\\densitycolouring.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\rendering\\algorithms\\densitycolouring.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\fractalvisualizer\\generation\\transformation.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\generation\\transformation.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|c:\\users\\gggeo\\downloads\\fractalvisualizer_rendering_overhaul\\fractalvisualizer\\fractalvisualizer\\rendering\\utils\\colourmanager.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\rendering\\utils\\colourmanager.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\fractalvisualizer\\generation\\chaosgame.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\generation\\chaosgame.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|c:\\users\\gggeo\\downloads\\fractalvisualizer_rendering_overhaul\\fractalvisualizer\\fractalvisualizer\\rendering\\utils\\rendersettings.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\rendering\\utils\\rendersettings.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\fractalvisualizer\\core\\presets.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\core\\presets.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|c:\\users\\gggeo\\downloads\\fractalvisualizer_rendering_overhaul\\fractalvisualizer\\fractalvisualizer\\rendering\\utils\\bitmapwriter.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\rendering\\utils\\bitmapwriter.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|c:\\users\\gggeo\\downloads\\fractalvisualizer_rendering_overhaul\\fractalvisualizer\\fractalvisualizer\\core\\general utils\\events.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\core\\general utils\\events.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|c:\\users\\gggeo\\downloads\\fractalvisualizer_rendering_overhaul\\fractalvisualizer\\fractalvisualizer\\rendering\\algorithms\\colouringalgorithm.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\rendering\\algorithms\\colouringalgorithm.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|c:\\users\\gggeo\\downloads\\fractalvisualizer_rendering_overhaul\\fractalvisualizer\\fractalvisualizer\\mathsparse\\expressions\\binaryoperatorexpression.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{61BC9D91-31FE-4F56-8730-E51841F60B2C}|FractalVisualizer\\FractalVisualizer.vbproj|solutionrelative:fractalvisualizer\\mathsparse\\expressions\\binaryoperatorexpression.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,76 +62,120 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ParsedExpression.vb",
-              "DocumentMoniker": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\MathsParse\\ParsedExpression.vb",
-              "RelativeDocumentMoniker": "FractalVisualizer\\MathsParse\\ParsedExpression.vb",
-              "ToolTip": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\MathsParse\\ParsedExpression.vb",
-              "RelativeToolTip": "FractalVisualizer\\MathsParse\\ParsedExpression.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "PointStorage.vb",
+              "DocumentMoniker": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Core\\PointStorage.vb",
+              "RelativeDocumentMoniker": "FractalVisualizer\\Core\\PointStorage.vb",
+              "ToolTip": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Core\\PointStorage.vb",
+              "RelativeToolTip": "FractalVisualizer\\Core\\PointStorage.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-12-13T00:08:20.03Z"
+              "WhenOpened": "2026-12-13T22:44:16.224Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FractalDefinition.vb",
-              "DocumentMoniker": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\Generation\\FractalDefinition.vb",
-              "RelativeDocumentMoniker": "FractalVisualizer\\Generation\\FractalDefinition.vb",
-              "ToolTip": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\Generation\\FractalDefinition.vb",
-              "RelativeToolTip": "FractalVisualizer\\Generation\\FractalDefinition.vb",
+              "DocumentIndex": 3,
+              "Title": "ColourManager.vb",
+              "DocumentMoniker": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Rendering\\Utils\\ColourManager.vb",
+              "RelativeDocumentMoniker": "FractalVisualizer\\Rendering\\Utils\\ColourManager.vb",
+              "ToolTip": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Rendering\\Utils\\ColourManager.vb",
+              "RelativeToolTip": "FractalVisualizer\\Rendering\\Utils\\ColourManager.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-12-13T00:07:19.603Z"
+              "WhenOpened": "2026-12-13T22:44:02.255Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "FractalGenerator.vb",
-              "DocumentMoniker": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\Generation\\FractalGenerator.vb",
-              "RelativeDocumentMoniker": "FractalVisualizer\\Generation\\FractalGenerator.vb",
-              "ToolTip": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\Generation\\FractalGenerator.vb",
-              "RelativeToolTip": "FractalVisualizer\\Generation\\FractalGenerator.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Title": "FractalController.vb",
+              "DocumentMoniker": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Core\\FractalController.vb",
+              "RelativeDocumentMoniker": "FractalVisualizer\\Core\\FractalController.vb",
+              "ToolTip": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Core\\FractalController.vb",
+              "RelativeToolTip": "FractalVisualizer\\Core\\FractalController.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-12-13T00:07:29.844Z",
+              "WhenOpened": "2026-12-13T22:39:15.439Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ChaosGame.vb",
-              "DocumentMoniker": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\Generation\\ChaosGame.vb",
-              "RelativeDocumentMoniker": "FractalVisualizer\\Generation\\ChaosGame.vb",
-              "ToolTip": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\Generation\\ChaosGame.vb",
-              "RelativeToolTip": "FractalVisualizer\\Generation\\ChaosGame.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "RenderSettings.vb",
+              "DocumentMoniker": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Rendering\\Utils\\RenderSettings.vb",
+              "RelativeDocumentMoniker": "FractalVisualizer\\Rendering\\Utils\\RenderSettings.vb",
+              "ToolTip": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Rendering\\Utils\\RenderSettings.vb",
+              "RelativeToolTip": "FractalVisualizer\\Rendering\\Utils\\RenderSettings.vb",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wAwAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-12-13T00:07:21.855Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Transformation.vb",
-              "DocumentMoniker": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\Generation\\Transformation.vb",
-              "RelativeDocumentMoniker": "FractalVisualizer\\Generation\\Transformation.vb",
-              "ToolTip": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\Generation\\Transformation.vb",
-              "RelativeToolTip": "FractalVisualizer\\Generation\\Transformation.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-12-13T00:07:36.222Z"
+              "WhenOpened": "2026-12-13T22:37:45.373Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Presets.vb",
-              "DocumentMoniker": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\Core\\Presets.vb",
-              "RelativeDocumentMoniker": "FractalVisualizer\\Core\\Presets.vb",
-              "ToolTip": "C:\\Users\\gggeo\\Documents\\GitHub\\Fractal Visualizer\\FractalVisualizer\\FractalVisualizer\\Core\\Presets.vb",
-              "RelativeToolTip": "FractalVisualizer\\Core\\Presets.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Title": "BitmapWriter.vb",
+              "DocumentMoniker": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Rendering\\Utils\\BitmapWriter.vb",
+              "RelativeDocumentMoniker": "FractalVisualizer\\Rendering\\Utils\\BitmapWriter.vb",
+              "ToolTip": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Rendering\\Utils\\BitmapWriter.vb",
+              "RelativeToolTip": "FractalVisualizer\\Rendering\\Utils\\BitmapWriter.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-12-13T00:04:55.94Z"
+              "WhenOpened": "2026-12-13T22:37:41.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Events.vb",
+              "DocumentMoniker": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Core\\General Utils\\Events.vb",
+              "RelativeDocumentMoniker": "FractalVisualizer\\Core\\General Utils\\Events.vb",
+              "ToolTip": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Core\\General Utils\\Events.vb",
+              "RelativeToolTip": "FractalVisualizer\\Core\\General Utils\\Events.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-13T22:37:28.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ColouringAlgorithm.vb",
+              "DocumentMoniker": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Rendering\\Algorithms\\ColouringAlgorithm.vb",
+              "RelativeDocumentMoniker": "FractalVisualizer\\Rendering\\Algorithms\\ColouringAlgorithm.vb",
+              "ToolTip": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Rendering\\Algorithms\\ColouringAlgorithm.vb",
+              "RelativeToolTip": "FractalVisualizer\\Rendering\\Algorithms\\ColouringAlgorithm.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-13T22:36:14.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BinaryOperatorExpression.vb",
+              "DocumentMoniker": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\MathsParse\\Expressions\\BinaryOperatorExpression.vb",
+              "RelativeDocumentMoniker": "FractalVisualizer\\MathsParse\\Expressions\\BinaryOperatorExpression.vb",
+              "ToolTip": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\MathsParse\\Expressions\\BinaryOperatorExpression.vb",
+              "RelativeToolTip": "FractalVisualizer\\MathsParse\\Expressions\\BinaryOperatorExpression.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-13T22:36:03.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DensityColouring.vb",
+              "DocumentMoniker": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Rendering\\Algorithms\\DensityColouring.vb",
+              "RelativeDocumentMoniker": "FractalVisualizer\\Rendering\\Algorithms\\DensityColouring.vb",
+              "ToolTip": "C:\\Users\\gggeo\\Downloads\\FractalVisualizer_Rendering_Overhaul\\FractalVisualizer\\FractalVisualizer\\Rendering\\Algorithms\\DensityColouring.vb",
+              "RelativeToolTip": "FractalVisualizer\\Rendering\\Algorithms\\DensityColouring.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwAkAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-13T22:35:57.837Z",
+              "EditorCaption": ""
             }
           ]
         }

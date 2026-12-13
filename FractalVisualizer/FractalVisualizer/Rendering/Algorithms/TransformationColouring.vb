@@ -7,39 +7,22 @@
         End Get
     End Property
 
-    Public Property Colours As New List(Of Color) From {
-        Color.Red,
-        Color.Blue,
-        Color.Green,
-        Color.Yellow,
-        Color.Purple
-    }
-
-    Public Overrides Function GenerateBitmap(context As ColouringContext) As Bitmap
-
-        Dim pixels(context.Width * context.Height - 1) As Integer
+    Public Overrides Sub Render(
+        context As RenderContext,
+        pixels As Integer(),
+        settings As RenderSettings
+    )
+        Dim colours As List(Of Color) = settings.TransformationColours
+        If colours.Count = 0 Then Return
 
         For Each point As Fpoint In context.Points
-            Dim screenX As Integer
-            Dim screenY As Integer
+            Dim x As Integer
+            Dim y As Integer
+            If Not context.TryWorldToScreen(point, x, y) Then Continue For
+            If point.Transformation < 0 OrElse point.Transformation >= colours.Count Then Continue For
 
-            If Not context.TryWorldToScreen(point, screenX, screenY) Then
-                Continue For
-            End If
-
-            If point.Transformation < 0 OrElse point.Transformation >= Colours.Count Then
-                Continue For
-
-            End If
-
-            Dim pixelIndex As Integer = screenY * context.Width + screenX
-
-            pixels(pixelIndex) = Colours(point.Transformation).ToArgb()
-
+            pixels(y * context.Width + x) = colours(point.Transformation).ToArgb()
         Next
-
-        Return BitmapWriter.CreateBitmap(pixels, context.Width, context.Height)
-
-    End Function
+    End Sub
 
 End Class

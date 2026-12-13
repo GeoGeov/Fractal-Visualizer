@@ -19,7 +19,21 @@
 
         'Add a default colouring layer to the manager.
         'temporary, for testing purposes.
+        Colouring.AddLayer(New DensityColouring())
+
+        Dim layer = Colouring.Layers.Last()
+        layer.PrimaryColour = Color.Black
+        layer.SecondaryColour = Color.Cyan
+        layer.BlendMode = BlendMode.Normal
+
         Colouring.AddLayer(New TransformationColouring())
+        layer = Colouring.Layers.Last()
+        layer.TransformationColours = New List(Of Color) From {
+            Color.FromArgb(80, 255, 0, 0),
+            Color.FromArgb(80, 0, 0, 255),
+            Color.FromArgb(80, 0, 255, 0)
+        }
+        layer.BlendMode = BlendMode.Add
 
         Generator = New FractalGenerator(Store)
         Renderer = New FractalRenderer(Camera, Colouring)
